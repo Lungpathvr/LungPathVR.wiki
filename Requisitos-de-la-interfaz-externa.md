@@ -12,7 +12,7 @@ Actualmente, no contamos con interfaces diseñadas. A continuación, se presenta
 ## 3.2 Interfaces de hardware  
 El sistema **LungPath VR** interactuará con el siguiente hardware:  
 - **Gafas de Realidad Virtual:** Oculus (en el futuro se evaluará compatibilidad con otros modelos).  
-- **Computadoras de desarrollo:** Mac Studio, equipos con soporte para desarrollo en 3D y VR.  
+- **Computadoras de desarrollo:** equipos con soporte para desarrollo en 3D y VR.  
 - **Sensores y controladores VR:** Se integrarán los controladores estándar de Oculus para interacción con el entorno virtual.  
 
 ## 3.3 Interfaces de software  
