@@ -9,3 +9,5 @@
 * Johnatan Matheu Ruales Galvis; Correo: johnatan.ruales@campusucc.edu.co
 
 * Alejandro España Meza; Correo: alejandro.espaname@campusucc.edu.co
+
+* Nicolás Alejandro García Pasmiño: no c
