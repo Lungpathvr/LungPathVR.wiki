@@ -8,10 +8,10 @@
 
 ## 1.3 Público destinatario y sugerencias de lectura  
 Este documento está dirigido a:  
-- **Desarrolladores de software**: deben centrarse en la sección de "Requerimientos del sistema" para comprender las funcionalidades clave del simulador.  
-- **Profesionales de la salud y expertos en oncología**: su retroalimentación será clave para validar la precisión médica del sistema.  
-- **Investigadores en inteligencia artificial y realidad virtual**: pueden aportar mejoras en los algoritmos de simulación y la experiencia inmersiva.  
-- **Project managers y partes interesadas**: utilizarán este documento como referencia para asegurar que los requisitos y objetivos del proyecto se cumplan.  
+- **Estudiantes de medicina y carreras relacionadas con la salud**: utilizarán el simulador como herramienta de aprendizaje para comprender mejor el cáncer de pulmón, su desarrollo y las opciones de tratamiento.  
+- **Profesionales de la salud en formación**: podrán entrenarse en el diagnóstico y tratamiento del cáncer pulmonar en un entorno virtual antes de enfrentarse a casos reales.  
+- **Docentes y académicos**: emplearán el simulador como material didáctico para la enseñanza en universidades y centros de formación médica.  
+- **Desarrolladores del proyecto**: deben centrarse en la sección de "Requerimientos del sistema" para comprender las funcionalidades clave del simulador.  
 
 ## 1.4 Alcance del producto  
 LungPath VR es un simulador de realidad virtual diseñado para entrenar a estudiantes y profesionales de la salud en el diagnóstico y tratamiento del cáncer de pulmón. Sus principales características incluyen:  
