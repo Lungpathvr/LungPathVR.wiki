@@ -1,5 +1,7 @@
 # LungPathVR
-![image](https://github.com/user-attachments/assets/45c805c3-cd37-43d6-a6ef-df2536abd191)
+![fotoooo](https://github.com/user-attachments/assets/4c3dc230-6756-4d11-92a6-132aeb23c0b4)
+
+
 
 
 # INTEGRANTES:
