@@ -37,3 +37,4 @@ El sistema utilizará diferentes protocolos de comunicación para garantizar la 
 
 - **Soporte para exportación de datos médicos:**  
   Se permitirá la integración con formatos estándar de imágenes médicas como **DICOM**, para analizar casos clínicos y validar diagnósticos dentro del simulador.  
+
